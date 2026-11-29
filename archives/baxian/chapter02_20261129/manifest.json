@@ -1,0 +1,149 @@
+{
+  "chapter": "凡人不退",
+  "director_approved": true,
+  "timeline_plan_seconds": 100,
+  "frames": [
+    {
+      "shot": "C02-K01",
+      "file": "frames/C02-K01.png",
+      "sha256": "d60412c3587f185aef894ec9a9e88f23fde4444826d3befcdec066368525fc37",
+      "previous_archive_hash_match": true,
+      "pixels": "941×1670"
+    },
+    {
+      "shot": "C02-K02",
+      "file": "frames/C02-K02.png",
+      "sha256": "cbae8cef759f48a4fa32b20d2871e92ac3cdb7571c83a4c23f5dc8e3a869a12e",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K03",
+      "file": "frames/C02-K03.png",
+      "sha256": "a419b8e8bc680cafa96fff3be0b7949ab03ef9600868ef69554a4f5c6e0ef2b0",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1670"
+    },
+    {
+      "shot": "C02-K04",
+      "file": "frames/C02-K04.png",
+      "sha256": "0ac0838e634a994862ce770ceb2936ae3fb909a5a088b7b8fc17ef3532d56c4d",
+      "previous_archive_hash_match": false,
+      "pixels": "942×1670"
+    },
+    {
+      "shot": "C02-K05",
+      "file": "frames/C02-K05.png",
+      "sha256": "4aae603872f9ecab7ae6d6097a1cbf468acf9ec26114b06766be4c6258665d5b",
+      "previous_archive_hash_match": false,
+      "pixels": "942×1670"
+    },
+    {
+      "shot": "C02-K06",
+      "file": "frames/C02-K06.png",
+      "sha256": "542f065b4e48431d98a4058acdd57298e3c1b44210dffd28b49339b389978f58",
+      "previous_archive_hash_match": false,
+      "pixels": "942×1670"
+    },
+    {
+      "shot": "C02-K07",
+      "file": "frames/C02-K07.png",
+      "sha256": "b8c960efa5048f9940db1cd5cf973f696d96c5378a61a29f7370ae84ce393a53",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K08",
+      "file": "frames/C02-K08.png",
+      "sha256": "ec3d56298645257195d6c262b37de6d62dde37ddcac6524b8de54ef60c8bac63",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K09",
+      "file": "frames/C02-K09.png",
+      "sha256": "8565d03b3e0d526d6e395244f553acaec187cbbbc94a8af0a9c667654c8cbdd9",
+      "previous_archive_hash_match": true,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K10",
+      "file": "frames/C02-K10.png",
+      "sha256": "41fd92fd2a7406f68d5b867fe5fc5276bb9fde8015520ef8baf59dd22e66e821",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K11",
+      "file": "frames/C02-K11.png",
+      "sha256": "9a51f12ff1afcc5804f7ecaa5e8aa564c33dfc1b68903ad8d7fd570bf40c927f",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K12",
+      "file": "frames/C02-K12.png",
+      "sha256": "d6877a6d660e1342c59cfd1adb2528162b73fb8184a7787ad6edd616615f3d3b",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K13",
+      "file": "frames/C02-K13.png",
+      "sha256": "e1402b33097b8209d3a9e40e6a8c3f6e3abd98ea1caec44ec4db2d9fbafaf8f4",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K14",
+      "file": "frames/C02-K14.png",
+      "sha256": "b6269de95b459972feca9519ad39e2e9952db46bf1997d4bc2c1018f3f9cb085",
+      "previous_archive_hash_match": true,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K15",
+      "file": "frames/C02-K15.png",
+      "sha256": "546cbca25165da131aa241412cdb463d9abe416bd17ac3b0e0981592734fd35a",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K16",
+      "file": "frames/C02-K16.png",
+      "sha256": "d95abc59b95b1fbf5c0d5cd20e9ab5f0b17a28b8e2dad4b059e2e02dc1dbc813",
+      "previous_archive_hash_match": true,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K17",
+      "file": "frames/C02-K17.png",
+      "sha256": "ddb8c4a77520bc11606654da89f31228bc615e8ad1258f84619f54f6fd3359dc",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K18",
+      "file": "frames/C02-K18.png",
+      "sha256": "5feba7c41bbb7cdfe8fd44ca3d10a7037ec33697f77c6eaa4c8454bb0a4a407f",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    },
+    {
+      "shot": "C02-K19",
+      "file": "frames/C02-K19.png",
+      "sha256": "d38197db320818cd7b91122c84df85413a72bf8c5d3aeae93b720b9553880e86",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1671"
+    },
+    {
+      "shot": "C02-K20",
+      "file": "frames/C02-K20.png",
+      "sha256": "d351b62d92d12e7245f54494466802c8addf3cf515fee2d973133f5f297a490e",
+      "previous_archive_hash_match": false,
+      "pixels": "941×1672"
+    }
+  ],
+  "original_png_package": "https://chatgpt.com/library?file_id=libfile_8c792c69ccf88191899ec26c6d2fe6d9&account_id=personal",
+  "exact_match_scope": "prior GitHub archive manifest records reachable from e22282fc561055b2e65f0aa3898848cd9f08e5de"
+}
